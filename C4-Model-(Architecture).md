@@ -1,4 +1,6 @@
 Context Diagram:
+![C4-Context drawio](https://user-images.githubusercontent.com/81776357/191010121-dec5b60f-8fcb-4b94-94a3-383a763de200.svg)
+
 
 
 Containers Diagram:
